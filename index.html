@@ -1,197 +1,227 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Smart Waste Management Awareness</title>
-  <style>
-    /* Reset and base styles */
-    * {
-      box-sizing: border-box;
-    }
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      background: #f0f4f8;
-      color: #333;
-      line-height: 1.6;
-    }
-    header {
-      background: #2e8b57;
-      color: white;
-      padding: 2rem 1rem;
-      text-align: center;
-      box-shadow: 0 4px 8px rgba(46,139,87,0.3);
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5rem;
-    }
-    header p {
-      margin-top: 0.5rem;
-      font-weight: 300;
-      font-size: 1.2rem;
-    }
-    main {
-      max-width: 900px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-    }
-    section {
-      background: white;
-      margin-bottom: 2rem;
-      padding: 1.5rem 2rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
-    section h2 {
-      color: #2e8b57;
-      margin-top: 0;
-    }
-    ul {
-      padding-left: 1.2rem;
-    }
-    .btn {
-      display: inline-block;
-      background: #2e8b57;
-      color: white;
-      padding: 0.7rem 1.4rem;
-      text-decoration: none;
-      border-radius: 25px;
-      font-weight: 600;
-      transition: background 0.3s ease;
-      margin-top: 1rem;
-    }
-    .btn:hover {
-      background: #276b46;
-    }
-    footer {
-      text-align: center;
-      padding: 1rem;
-      font-size: 0.9rem;
-      color: #555;
-      background: #e6f2e6;
-    }
-    /* Interactive toggle styles */
-    .toggle-content {
-      display: none;
-      margin-top: 1rem;
-      background: #e9f5e9;
-      padding: 1rem;
-      border-left: 4px solid #2e8b57;
-      border-radius: 4px;
-    }
-    .toggle-btn {
-      cursor: pointer;
-      background: #d0e8d0;
-      border: none;
-      padding: 0.5rem 1rem;
-      color: #2e8b57;
-      border-radius: 20px;
-      font-weight: bold;
-      transition: background 0.3s ease;
-    }
-    .toggle-btn:hover {
-      background: #b3d8b3;
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageTurner Books | Pre-Loved Stories</title>
+    <style>
+        /* Internal CSS for Styling */
+        body {
+            background-color: #fcf8f2;
+            color: #2c1d11;
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+        header, footer {
+            background-color: #4a3525;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+        }
+        header a {
+            color: #fcdab7;
+            margin: 0 10px;
+            text-decoration: none;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        table, th, td {
+            border: 1px solid #bcaba0;
+        }
+        th, td {
+            padding: 12px;
+            text-align: left;
+        }
+        th {
+            background-color: #6d523d;
+            color: white;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+        }
+        .hero-img {
+            display: block;
+            margin: 20px auto;
+            max-width: 400px;
+        }
+    </style>
 </head>
 <body>
-  <header>
-    <h1>Smart Waste Management Awareness</h1>
-    <p>Building a cleaner, greener future with technology</p>
-  </header>
 
-  <main>
-    <section>
-      <h2>What is Smart Waste Management?</h2>
-      <p>Smart waste management uses technology like sensors, data analytics, and IoT devices to optimize the collection, processing, and disposal of waste.</p>
-      <button class="toggle-btn" onclick="toggleContent('more1')">Learn More</button>
-      <div class="toggle-content" id="more1">
-        <p>Traditional waste collection often leads to inefficiencies, overflow bins, and unnecessary trips by garbage trucks. Smart systems improve efficiency by monitoring waste levels in real-time and optimizing collection routes.</p>
-      </div>
-    </section>
+    <!-- Header Section / Navigation -->
+    <header>
+        <h1>Welcome to PageTurner Books</h1>
+        <p>Giving pre-loved books a second chance to inspire.</p>
+        <nav>
+            <!-- Bookmark Link -->
+            <a href="#inventory">View Inventory</a> | 
+            <!-- Internal Link using ID -->
+            <a href="#about-us">About Our Shop</a> | 
+            <a href="#contact">Contact Us</a>
+        </nav>
+    </header>
 
-    <section>
-      <h2>Benefits of Smart Waste Management</h2>
-      <ul>
-        <li>Reduces operational costs for cities and companies</li>
-        <li>Decreases environmental pollution</li>
-        <li>Improves recycling rates and resource recovery</li>
-        <li>Reduces carbon footprint by optimizing waste truck routes</li>
-        <li>Enhances cleanliness and quality of life in urban areas</li>
-      </ul>
-    </section>
+    <div class="container">
 
-    <section>
-      <h2>How It Works</h2>
-      <p>Smart waste bins are equipped with sensors that measure the fill level of the bin. This data is sent to a central system that analyzes it and plans efficient collection schedules.</p>
-      <button class="toggle-btn" onclick="toggleContent('more2')">See Example</button>
-      <div class="toggle-content" id="more2">
-        <p>For example, if a bin is only 30% full, the system can delay collection to save fuel and labor. Conversely, if a bin is 90% full, it will prioritize emptying it to avoid overflow.</p>
-      </div>
-    </section>
+        <!-- Main Introduction Section -->
+        <div id="intro">
+            <h2>Your Next Adventure is Waiting</h2>
+            <p>We believe that every crease, notes in the margin, and dog-eared page tells a story within a story. Our bookstore curation spans thousands of gently used titles seeking new homes at unbeatable prices.</p>
+            
+            <!-- Descriptive Image element -->
+            <img class="hero-img" src="images/bookstore.png" alt="bookstore">
+        </div>
 
-    <section style="text-align:center;">
-      <h2>Join the Movement</h2>
-      <p>Together, we can build smarter cities that are cleaner and more sustainable. Spread the word and support smart waste management initiatives.</p>
-      <a href="#contact" class="btn">Contact Us</a>
-    </section>
+        <!-- About Us Section -->
+        <div id="about-us">
+            <h2>About Our Mission</h2>
+            <p>Founded in 2026, PageTurner Books actively promotes sustainable reading habits by recycling literature across your neighborhood.</p>
+            
+            <!-- Description List -->
+            <h3>Our Grading Guidelines</h3>
+            <dl>
+                <dt>Like New</dt>
+                <dd>The book shows no visible signs of wear and looks unread.</dd>
+                <dt>Very Good</dt>
+                <dd>Minimal wear on the cover, pages are clean with no markings.</dd>
+                <dt>Well-Loved</dt>
+                <dd>May include spine creases, notes, or slight discoloration, but fully readable.</dd>
+            </dl>
+        </div>
 
-    <section id="contact">
-      <h2>Submit a Wastage Report</h2>
-      <p>If you notice any waste issues or want to report overflowing bins, please fill out the form below.</p>
-      <form onsubmit="handleSubmit(event)">
-        <label for="location">Location of Waste Issue:</label><br />
-        <input type="text" id="location" name="location" required style="width:100%; padding: 0.5rem; margin-bottom:1rem;" /><br />
+        <!-- Inventory and Lists Section -->
+        <div id="inventory">
+            <h2>Browse Categories &amp; Highlights</h2>
+            <p>Check out how our store layout helps you find the right match quickly.</p>
 
-        <label for="issueType">Type of Issue:</label><br />
-        <select id="issueType" name="issueType" required style="width:100%; padding: 0.5rem; margin-bottom:1rem;">
-          <option value="">--Please choose an option--</option>
-          <option value="Overflowing Bin">Overflowing Bin</option>
-          <option value="Missed Collection">Missed Collection</option>
-          <option value="Damaged Bin">Damaged Bin</option>
-          <option value="Illegal Dumping">Illegal Dumping</option>
-          <option value="Other">Other</option>
-        </select><br />
+            <!-- Unordered Nested List -->
+            <h3>Popular Genres</h3>
+            <ul>
+                <li>Fiction
+                    <ul>
+                        <li>Classic Literature</li>
+                        <li>Sci-Fi &amp; Fantasy</li>
+                        <li>Mystery &amp; Thrillers</li>
+                    </ul>
+                </li>
+                <li>Non-Fiction
+                    <ul>
+                        <li>Biographies</li>
+                        <li>History &amp; Politics</li>
+                    </ul>
+                </li>
+            </ul>
 
-        <label for="details">Additional Details:</label><br />
-        <textarea id="details" name="details" rows="4" required style="width:100%; padding: 0.5rem; margin-bottom:1rem;"></textarea><br />
+            <!-- Ordered Nested List -->
+            <h3>Top 3 Best Sellers This Week</h3>
+            <ol>
+                <li>The Great Gatsby (Classic)
+                    <ol>
+                        <li>F. Scott Fitzgerald</li>
+                        <li>Grade: Very Good</li>
+                    </ol>
+                </li>
+                <li>Dune (Sci-Fi)
+                    <ol>
+                        <li>Frank Herbert</li>
+                        <li>Grade: Well-Loved</li>
+                    </ol>
+                </li>
+                <li>Sapiens (History)
+                    <ol>
+                        <li>Yuval Noah Harari</li>
+                        <li>Grade: Like New</li>
+                    </ol>
+                </li>
+            </ol>
+        </div>
 
-        <button type="submit" class="btn">Submit Report</button>
-      </form>
-      <p id="form-response" style="color: green; font-weight: bold; margin-top:1rem;"></p>
-    </section>
-  </main>
+        <!-- Pricing Table Section -->
+        <div id="pricing">
+            <h2>Current Featured Deals</h2>
+            <p>Our flat rates depend strictly on the category and physical condition of the copy.</p>
+            
+            <!-- HTML Table Element -->
+            <table>
+                <thead>
+                    <tr>
+                        <th>Book Title</th>
+                        <th>Author</th>
+                        <th>Condition Grade</th>
+                        <th>Our Price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>To Kill a Mockingbird</td>
+                        <td>Harper Lee</td>
+                        <td>Very Good</td>
+                        <td>$4.50</td>
+                    </tr>
+                    <tr>
+                        <td>1984</td>
+                        <td>George Orwell</td>
+                        <td>Well-Loved</td>
+                        <td>$3.00</td>
+                    </tr>
+                    <tr>
+                        <td>The Hobbit</td>
+                        <td>J.R.R. Tolkien</td>
+                        <td>Like New</td>
+                        <td>$6.00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-  <footer>
-    &copy; 2025 Smart Waste Management Awareness. All rights reserved.
-  </footer>
+        <!-- External and Interactive Links Section -->
+        <div id="partners">
+            <h2>Community Partnerships</h2>
+            <p>Click below to see our local literacy community project features:</p>
+            
+            <!-- External Link with target="_blank" -->
+            <p>Visit our primary partner: <a href="https://bookgivingday.com" target="_blank">International Book Giving Day</a></p>
+            
+            <!-- Clickable Image Link -->
+            <p>Click the banner below to explore rare global collections:</p>
+            <a href="https://gutenberg.org" target="_blank">
+                <img src="images/gutunberg.png" alt="Click to browse Project Gutenberg library banner" style="width:200px; border: 2px solid #6d523d;">
+            </a>
+        </div>
 
-  <script>
-    function toggleContent(id) {
-      const el = document.getElementById(id);
-      if (el.style.display === "block") {
-        el.style.display = "none";
-      } else {
-        el.style.display = "block";
-      }
-    }
+        <!-- Contact Section -->
+        <div id="contact" style="background-color: #f5eae1; padding: 20px; border-radius: 4px; margin-top: 20px;">
+            <h2>Contact PageTurner Books</h2>
+            <p>Have books you want to sell or donate? Reach out directly via the immediate channels listed below.</p>
+            
+            <!-- Email and Phone Links -->
+            <ul>
+                <li><strong>Email Us:</strong> <a href="mailto:pageturnerbooks@gmail.com">pageturnerbooks@gmail.com</a></li>
+                <li><strong>Call Us:</strong> <a href="tel:+917418754884">+91 (741) 875-4884</a></li>
+            </ul>
+        </div>
 
-    function handleSubmit(event) {
-      event.preventDefault();
-      const location = event.target.location.value.trim();
-      const issueType = event.target.issueType.value.trim();
-      const details = event.target.details.value.trim();
+    </div>
 
-      if (location && issueType && details) {
-        document.getElementById('form-response').textContent =
-          `Thank you! Your wastage report for "${issueType}" at "${location}" has been received.`;
-        event.target.reset();
-      } else {
-        document.getElementById('form-response').textContent = "";
-      }
-    }
-  </script>
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 PageTurner Books. All rights reserved. Keep reading sustainably.</p>
+    </footer>
+
 </body>
 </html>
